@@ -59,5 +59,4 @@ The app will open in your browser (typically at http://localhost:8501).
 - **ModuleNotFoundError: google.genai**: Make sure `google-genai` is installed in the active environment.
 - **Streamlit not found**: `pip install streamlit` and re-run.
 
-## License
-Add your preferred license here (e.g., MIT).
+### Made with ❤️ by Pushkar Mondal
